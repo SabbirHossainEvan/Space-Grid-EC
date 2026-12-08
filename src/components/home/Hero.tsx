@@ -40,7 +40,7 @@ export function Hero() {
         className="absolute inset-0 bg-gradient-to-br from-[var(--color-brand-navy)] via-[var(--color-brand-navy-deep)] to-black/40"
         aria-hidden="true"
       />
-      {/* Subtle grid texture g */}
+      {/* Subtle grid texture */}
       <div
         className="absolute inset-0 bg-grid opacity-40"
         aria-hidden="true"
