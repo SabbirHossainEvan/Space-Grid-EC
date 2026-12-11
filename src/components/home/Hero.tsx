@@ -35,7 +35,7 @@ export function Hero() {
       className="relative flex min-h-[100svh] items-center overflow-hidden section-dark bg-[var(--color-brand-navy-deep)]"
       aria-labelledby="hero-title"
     >
-      {/* Dark gradient base layer (bottom) */}
+      {/* Dark gradient base layer (bottom)*/}
       <div
         className="absolute inset-0 bg-gradient-to-br from-[var(--color-brand-navy)] via-[var(--color-brand-navy-deep)] to-black/40"
         aria-hidden="true"
