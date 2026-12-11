@@ -49,7 +49,7 @@ export function Hero() {
           Layered ON TOP of the gradient so the skyline is visible. A
           right-side mask fades the left (text) side to transparent so
           the headline stays readable. */}
-      <div
+      {/* <div
         className="absolute inset-0 opacity-40"
         aria-hidden="true"
         style={{
@@ -62,7 +62,7 @@ export function Hero() {
           WebkitMaskImage:
             "linear-gradient(to right, transparent 0%, black 55%, black 100%)",
         }}
-      />
+      /> */}
 
       {/* Floating geometric shapes echoing the logo's cube motif */}
       <FloatingShapes />
