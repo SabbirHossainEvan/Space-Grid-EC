@@ -7,7 +7,7 @@ import { services } from "@/data/services";
 /**
  * A scrolling ticker of all six SPACEGRID service names, separated by a
  * small cube glyph that echoes the logo's geometric mark. Used as a visual
- * divider between home sections. Dark navy ba
+ * divider between home sections. Dark navy band.
  */
 export function ServiceTicker() {
   const t = useTranslations("ServicesNav");
